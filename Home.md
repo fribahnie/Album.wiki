@@ -1,4 +1,9 @@
 
+<img width="902" height="747" alt="Bildschirmfoto09-53-37" src="https://github.com/user-attachments/assets/5ec0ef27-9d1b-496e-ab5d-809a0ffc059f" />
+<img width="902" height="747" alt="Bildschirmfoto09-54-05" src="https://github.com/user-attachments/assets/5af06aba-ac28-4479-b2ac-42cec1041232" />
+<img width="559" height="480" alt="Bildschirmfoto11-55-23" src="https://github.com/user-attachments/assets/55321e43-65d4-473a-b9ec-284a1492c53a" />
+<img width="902" height="747" alt="Bildschirmfoto11-59-59" src="https://github.com/user-attachments/assets/710832b6-2036-4047-a7f3-a8aeb7263b41" />
+
 
 # AlbumEditor Anleitung
 ## Voraussetzungen:

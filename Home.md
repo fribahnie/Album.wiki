@@ -97,6 +97,6 @@ Der Vorschaueditor wird bei einer Skalierung von 100% winzig klein dargestellt, 
 **Abhilfe:** Das Album wird mit einer Bildschirmskalierung von 150% erstellt und erst zum Anschauen des fertigen Albums wird auf 100% umgestellt.
 
 **Oder:** Eingabeaufforderung aufrufen. Im bin-Verzeichnis dem eigentlichen Startbefehl mit 'Album.exe' 
-GDK_SCALE=2 vorausstellen, also in einer Zeile eingeben: "GDK_SCALE=2 '<Pfadangaben>'Album.exe". Damit wird der Vorschaueditor und seine Beschriftung um den Faktor 2 vergrößert. Kleiner Schönheitsfehler: Die Vorschaubilder wirken leicht unscharf, weil sie ebenfalls vergrößert werden. Der Vorteil dieser Lösung besteht darin, dass an der Bildschirmskalierung nichts verändert werden muss.
+GDK_SCALE=2 vorausstellen, also in einer Zeile eingeben: "GDK_SCALE=2 \<Pfadangaben\>Album.exe". Damit wird der Vorschaueditor und seine Beschriftung um den Faktor 2 vergrößert. Kleiner Schönheitsfehler: Die Vorschaubilder wirken leicht unscharf, weil sie ebenfalls vergrößert werden. Der Vorteil dieser Lösung besteht darin, dass an der Bildschirmskalierung nichts verändert werden muss.
 
 Viel Vergnügen mit dem AlbumEditor!

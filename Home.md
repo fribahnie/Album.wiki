@@ -1,3 +1,3 @@
 Welcome to the Album wiki!
 
-[Tutorial](./DOCS/AlbumEditor.md)
+[Tutorial](DOCS/AlbumEditor.md)

@@ -41,7 +41,7 @@ Für Windows 11. Speichere das Programm auf C:\ irgendwo im Benutzerverzeichnis,
 ### Das Startfenster
 Nach dem Start öffnet sich zunächst das Startfenster. Es dient der Auswahl des gewünschten Fotoalbums und verschiedener Grundeinstellungen.
 
-![Startfenster](https://bahret.crabdance.com:61610/index.php/s/yGcwrcMsREyzGQF)
+https://bahret.crabdance.com:61610/index.php/s/yGcwrcMsREyzGQF
 
 Ein kleines Demo-Album 'Meine_Hunde' existiert und kann studiert werden. Also einfach einmal 'Go!' wählen! Nun öffnet sich ein neues Fenster mit dem eigentlichen Vorschaueditor.
 

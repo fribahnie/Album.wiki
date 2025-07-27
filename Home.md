@@ -1,8 +1,3 @@
-
-<img width="902" height="747" alt="Bildschirmfoto09-53-37" src="https://github.com/user-attachments/assets/5ec0ef27-9d1b-496e-ab5d-809a0ffc059f" />
-<img width="902" height="747" alt="Bildschirmfoto09-54-05" src="https://github.com/user-attachments/assets/5af06aba-ac28-4479-b2ac-42cec1041232" />
-
-
 # AlbumEditor Anleitung
 ## Voraussetzungen:
 Eine x64-CPU, Linux oder Windows 11. Ein FullHD-Bildschirm oder ein 4K-Bildschirm.
@@ -51,6 +46,10 @@ Ein kleines Demo-Album 'Meine_Hunde' existiert und kann studiert werden. Also ei
 <img width="902" height="747" alt="Bildschirmfoto11-59-59" src="https://github.com/user-attachments/assets/710832b6-2036-4047-a7f3-a8aeb7263b41" />
 
 Probiere den Vorschaueditor aus! Du kannst durch des kleine Album blättern, die Beschriftung lesen und ändern oder auch neue Seiten erstellen. Wähle dazu im Menü 'Bearbeiten'->'Neue Seite' und dann die gewünschte Anzahl an Bildern, die die neue Seite enthalten soll. Das Menü bietet Dir anschließend mehrere Formatvorlagen an, von denen Du eine auswählst. Es erscheint die gewünschte Vorschauseite mit Default-Bildern. Per 'DragAndDrop' kannst Du nun die Default-Bilder durch Deine Bilder z.B. aus dem Windows-Explorer ersetzen. Einfach in das gewünschte Bildfeld rüberziehen und fertig! Wenn Du magst, wähle nun eine passende Überschrift, beschrifte die Bilder, erstelle einen Eintrag fürs Inhaltsverzeichnis.
+
+<img width="902" height="747" alt="Bildschirmfoto09-54-05" src="https://github.com/user-attachments/assets/5af06aba-ac28-4479-b2ac-42cec1041232" />
+
+<img width="902" height="747" alt="Bildschirmfoto09-53-37" src="https://github.com/user-attachments/assets/5ec0ef27-9d1b-496e-ab5d-809a0ffc059f" />
 
 Nachdem Du so eine oder mehrere neue Seiten erstellt hast, ist es an der Zeit, die Html-Seiten auszuprobieren. 
 

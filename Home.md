@@ -1,3 +1,3 @@
 Welcome to the Album wiki!
 
-[Tutorial](DOCS/AlbumEditor.md)
+[Tutorial](https://github.com/fribahnie/Album/DOCS/AlbumEditor.md)

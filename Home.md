@@ -30,6 +30,7 @@ Oder, noch einfacher, im Falle von Windows:
 
 herunterladen und ausführen. Installiert und startet automatisch den AlbumEditor.
 
+## Installation
 Für die zip-Dateinen gilt:
 
 ### …linux-x64.zip
@@ -59,7 +60,7 @@ Nachdem Du so eine oder mehrere neue Seiten erstellt hast, ist es an der Zeit, d
 Dafür kontrollieren wir zunächst die Einstellungen für das Display unter 'Einstellungen'. Implementiert sind die Displaygrößen 'FullHD', also eine Bildschirmbreite von 1920px und 4K, also 3840px. Wähle die für Deinen Bildschirm passende Einstellung.   
 
 **Wir erstellen das eigentliche Album:**
-Der Menüeintrag 'Datei' öffnet den Menüeintrag 'BaueHtml'. Damit werden die Html-Seiten erstellt. Das ist in wenigen Augenblicken erledigt. Wähle nun ebenfalls unter 'Datei' den Menüpunkt 'ZeigeAlbum'. Der Standardbrowser startet und zeigt die aktuelle Vorschauseite als fertige Albumseite. 
+Der Menüeintrag 'Datei' öffnet den Menüeintrag 'BaueHtml'. Damit werden die Html-Seiten erstellt. Das ist in wenigen Augenblicken erledigt. Wähle nun ebenfalls unter 'Datei' den Menüpunkt 'ZeigeAlbum'. Der Standardbrowser startet und zeigt die aktuelle Vorschauseite als fertige Albumseite. Es werden bewusst ganz einfache Html-Seiten erstellt. Der Grund dafür ist, dass wahrscheinlich auch noch in zwanzig Jahren einfache Html-Seiten angeschaut werden können. Und ein Fotoalbum soll ja über viele Jahre Freude machen.
 
 **Wir genießen unser Album:**
 Mit der Taste F11 kann der Browser den gesamten Bildschirm nutzen. Nehmen wir an, alles passt, dann kannst Du nun durch das fertige Album blättern, ins Inhaltsverzeichnis wechseln (Pfeil nach oben) und Dir die Bilder auch einzeln anzeigen lassen. Mögliche Probleme werden im nächsten Abschnitt behandelt.
@@ -103,4 +104,4 @@ GDK_SCALE=2 vorausstellen, also in einer Zeile eingeben: "GDK_SCALE=2 \<Pfadanga
 
 Viel Vergnügen mit dem AlbumEditor!
 
-Rückmeldungen zum AlbumEditor bitte an ``fribahnie@t-online.de
+Rückmeldungen jeglicher Art zum AlbumEditor bitte an fribahnie@t-online.de

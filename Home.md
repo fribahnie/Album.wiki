@@ -10,13 +10,15 @@ und
 
 > https://www.nuget.org/packages/GtkSharp.Runtime
 
-## Installation
+## Download
+Auf der Seite 'fribahnie/Album' rechts 'Releases' öffnen. Dort werden 
+die Downloads für die verschiedenen Plattformen angeboten. 
 
-Je nach Plattform aus dem Release
+Für Linux:
 
 > Album_2025-07-19_linux-x64.zip 
 
-oder
+für Windows:
 
 > Album_2025-07-19_win-x64.zip
 
@@ -30,10 +32,10 @@ herunterladen und ausführen. Installiert und startet automatisch den AlbumEdito
 
 Für die zip-Dateinen gilt:
 
-### …linux.zip
+### …linux-x64.zip
 Für Linux. Das Programm muss irgendwo im Benutzerverzeichnis gespeichert sein. Darüber hinaus braucht es keine Installation. Das Programm erwartet die Bilder für die Alben im Bilderverzeichnis. Gestartet wird das Programm mit der Datei 'Album' ganz unten im Verzeichnis 'bin'. Anklicken genügt.
 
-### …win.zip
+### …win-x64.zip
 Für Windows 11. Speichere das Programm auf C:\ irgendwo im Benutzerverzeichnis, also 'C:\Users\<username>\...'. Es erwartet die Bilder im Bilderverzeichnis. Der Sonderfall, dass die Bilder nicht auf C: sondern auf einem anderen Laufwerk gespeichert sind, wird unten extra behandelt. Gestartet wird das Programm mit der Datei 'Album.exe' ganz unten im Verzeichnis von 'bin'. Anklicken genügt.
 
 ### Das Startfenster
@@ -41,7 +43,7 @@ Nach dem Start öffnet sich zunächst das Startfenster. Es dient der Auswahl des
 
 <img width="559" height="480" alt="Bildschirmfoto11-55-23" src="https://github.com/user-attachments/assets/55321e43-65d4-473a-b9ec-284a1492c53a" />
 
-Ein kleines Demo-Album 'Meine_Hunde' existiert und kann studiert werden. Also einfach einmal 'Go!' wählen! Nun öffnet sich ein neues Fenster mit dem eigentlichen Vorschaueditor.
+Ein kleines Demo-Album 'Meine_Hunde' existiert bereits und kann studiert werden. Also einfach einmal 'Go!' wählen! Nun öffnet sich ein neues Fenster mit dem eigentlichen Vorschaueditor.
 
 <img width="902" height="747" alt="Bildschirmfoto11-59-59" src="https://github.com/user-attachments/assets/710832b6-2036-4047-a7f3-a8aeb7263b41" />
 
@@ -100,3 +102,5 @@ Der Vorschaueditor wird bei einer Skalierung von 100% winzig klein dargestellt, 
 GDK_SCALE=2 vorausstellen, also in einer Zeile eingeben: "GDK_SCALE=2 \<Pfadangaben\>Album.exe". Damit wird der Vorschaueditor und seine Beschriftung um den Faktor 2 vergrößert. Kleiner Schönheitsfehler: Die Vorschaubilder wirken leicht unscharf, weil sie ebenfalls vergrößert werden. Der Vorteil dieser Lösung besteht darin, dass an der Bildschirmskalierung nichts verändert werden muss.
 
 Viel Vergnügen mit dem AlbumEditor!
+
+Rückmeldungen zum AlbumEditor bitte an ``fribahnie@t-online.de

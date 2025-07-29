@@ -2,11 +2,7 @@
 ## Voraussetzungen:
 Eine x64-CPU, Linux oder Windows 11. Ein FullHD-Bildschirm oder ein 4K-Bildschirm.
 
-Außerdem müssen .NET9.0 Runtime, .NET Desktop Runtime 9.0 von Microsoft und GtkSharp.Runtime 3.24 installiert sein. Die Downloadadressen:
-
-> https://dotnet.microsoft.com/en-us/download/dotnet/9.0
-
-und
+Außerdem muss GtkSharp.Runtime 3.24 installiert sein. Die Downloadadressen:
 
 > https://www.nuget.org/packages/GtkSharp.Runtime
 

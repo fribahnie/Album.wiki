@@ -38,7 +38,28 @@ Für die zip-Dateien gilt:
 Für Linux. Das Programm muss irgendwo im Benutzerverzeichnis gespeichert sein. Darüber hinaus braucht es keine Installation. Das Programm erwartet die Bilder für die Alben im Bilderverzeichnis. Gestartet wird das Programm mit der Datei 'Album' ganz unten im Verzeichnis 'bin'. Anklicken genügt.
 
 ### …NixOS-….zip
-Die Version für NixOS. Das Programm irgendwo im Benutzerverzeichnis entpacken. Das Programm erwartet die Bilder für die Fotoalben im Verzeichnis 'Pictures'. Ins Verzeichnis Album wechseln. Beim ersten Start lautet der Befehl: 'nix run .'. Damit wird das Programm erstellt. Bei weiteren Starts: './result/bin/Album'. Dadurch öffnet sich das Startfenster. 
+Die Version für NixOS. Das Programm irgendwo im Benutzerverzeichnis entpacken. Das Programm erwartet die Bilder für die Fotoalben im Verzeichnis 'Pictures'. Ins Verzeichnis Album wechseln. Beim ersten Start lautet der Befehl:
+
+#### Building on NixOS
+
+```bash
+nix build
+nix run
+```
+Damit wird das Programm erstellt.
+
+Bei weiteren Starts genügt:
+
+```bash
+./result/bin/Album
+```
+Dadurch öffnet sich das Startfenster. 
+
+For development:
+
+```bash
+nix develop
+```
 
 ### …win-x64.zip
 Für Windows 11. Speichere das Programm auf C:\ irgendwo im Benutzerverzeichnis, also 'C:\Users\<username>\...'. Es erwartet die Bilder im Bilderverzeichnis. Der Sonderfall, dass die Bilder nicht auf C: sondern auf einem anderen Laufwerk gespeichert sind, wird unten extra behandelt. Gestartet wird das Programm mit der Datei 'Album.exe' ganz unten im Verzeichnis von 'bin'. Anklicken genügt.

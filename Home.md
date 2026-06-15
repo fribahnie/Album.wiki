@@ -6,6 +6,8 @@ Außerdem muss GtkSharp.Runtime 3.24 installiert sein. Die Downloadadressen:
 
 > https://www.nuget.org/packages/GtkSharp.Runtime
 
+Für NixOS braucht es vorweg keine weiteren Installationen. Die mitgelieferte flake.nix sorgt dafür, dass alles Notwendige installiert wird.
+
 ## Download
 Auf der Seite 'fribahnie/Album' rechts 'Releases' öffnen. Dort werden 
 die Downloads für die verschiedenen Plattformen angeboten. 
@@ -13,6 +15,9 @@ die Downloads für die verschiedenen Plattformen angeboten.
 Für Linux:
 
 > Album_2025-07-19_linux-x64.zip 
+Für NixOS:
+
+> AlbumEditor-NixOS_2026-06-15.zip
 
 für Windows:
 
@@ -27,10 +32,13 @@ Oder, noch einfacher, im Falle von Windows:
 herunterladen und ausführen. Installiert und startet automatisch den AlbumEditor.
 
 ## Installation
-Für die zip-Dateinen gilt:
+Für die zip-Dateien gilt:
 
 ### …linux-x64.zip
 Für Linux. Das Programm muss irgendwo im Benutzerverzeichnis gespeichert sein. Darüber hinaus braucht es keine Installation. Das Programm erwartet die Bilder für die Alben im Bilderverzeichnis. Gestartet wird das Programm mit der Datei 'Album' ganz unten im Verzeichnis 'bin'. Anklicken genügt.
+
+### …NixOS-….zip
+Die Version für NixOS. Das Programm irgendwo im Benutzerverzeichnis entpacken. Das Programm erwartet die Bilder für die Fotoalben im Verzeichnis 'Pictures'. Ins Verzeichnis Album wechseln. Beim ersten Start lautet der Befehl: 'nix run .'. Damit wird das Programm erstellt. Bei weiteren Starts: './result/bin/Album'. Dadurch öffnet sich das Startfenster. 
 
 ### …win-x64.zip
 Für Windows 11. Speichere das Programm auf C:\ irgendwo im Benutzerverzeichnis, also 'C:\Users\<username>\...'. Es erwartet die Bilder im Bilderverzeichnis. Der Sonderfall, dass die Bilder nicht auf C: sondern auf einem anderen Laufwerk gespeichert sind, wird unten extra behandelt. Gestartet wird das Programm mit der Datei 'Album.exe' ganz unten im Verzeichnis von 'bin'. Anklicken genügt.

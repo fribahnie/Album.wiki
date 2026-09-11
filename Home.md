@@ -1,6 +1,6 @@
 # AlbumEditor Anleitung
 ## Voraussetzungen:
-Eine x64-CPU, Linux oder Windows 11. Ein FullHD-Bildschirm oder ein 4K-Bildschirm.
+Eine x64-CPU, Linux (z.B. Debian oder NixOS) oder Windows 11. Ein FullHD-Bildschirm oder ein 4K-Bildschirm.
 
 Außerdem muss GtkSharp.Runtime 3.24 installiert sein. Die Downloadadressen:
 
@@ -15,6 +15,7 @@ die Downloads für die verschiedenen Plattformen angeboten.
 Für Linux:
 
 > 2026-09-11_linux-x64.zip 
+
 Für NixOS:
 
 > 2026-09-10_nixos.zip

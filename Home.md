@@ -14,14 +14,14 @@ die Downloads für die verschiedenen Plattformen angeboten.
 
 Für Linux:
 
-> Album_2025-07-19_linux-x64.zip 
+> 2026-09-11_linux-x64.zip 
 Für NixOS:
 
-> AlbumEditor-NixOS_2026-06-15.zip
+> 2026-09-10_nixos.zip
 
 für Windows:
 
-> Album_2025-07-19_win-x64.zip
+> 2026-09-10_win-x64.zip
 
 herunterladen und entpacken.
 
@@ -37,7 +37,7 @@ Für die zip-Dateien gilt:
 ### …linux-x64.zip
 Für Linux. Das Programm muss irgendwo im Benutzerverzeichnis gespeichert sein. Darüber hinaus braucht es keine Installation. Das Programm erwartet die Bilder für die Alben im Bilderverzeichnis. Gestartet wird das Programm mit der Datei 'Album' ganz unten im Verzeichnis 'bin'. Anklicken genügt.
 
-### …NixOS-….zip
+### …nixOS.zip
 Die Version für NixOS. Das Programm irgendwo im Benutzerverzeichnis entpacken. Das Programm erwartet die Bilder für die Fotoalben im Verzeichnis 'Pictures'. Ins Verzeichnis Album wechseln. Beim ersten Start lautet der Befehl:
 
 #### Building on NixOS

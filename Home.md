@@ -15,7 +15,7 @@ die Downloads für die verschiedenen Plattformen angeboten.
 **Vorsicht bei wiederholten Installationen:**
 
 Bestehende Fotoalben vorher **unbedingt sichern und an einen sicheren Ort kopieren**.
-Eine Neuinstallation am selben Ort, an dem schon bislang der AlbumEditor war, überschreibt gnadenlos alle bestehenden Fotoalben. Sie lassen sich nicht wieder herstellen. Aber die Sicherungskopien können nach der Neuinstallation ins Verzeichnin 'Fotoalben' zurück kopiert werden.
+Eine Neuinstallation am selben Ort, an dem schon bislang der AlbumEditor war, überschreibt gnadenlos alle bestehenden Fotoalben. Sie lassen sich nicht wieder herstellen. Die Sicherungskopien können nach der Neuinstallation ins Verzeichnin 'Fotoalben' zurück kopiert werden.
 
 Für Linux:
 

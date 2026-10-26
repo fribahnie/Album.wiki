@@ -12,9 +12,14 @@ Für NixOS braucht es vorweg keine weiteren Installationen. Die mitgelieferte fl
 Auf der Seite 'fribahnie/Album' rechts 'Releases' öffnen. Dort werden 
 die Downloads für die verschiedenen Plattformen angeboten. 
 
+**Vorsicht bei wiederholten Installationen:**
+
+Bestehende Fotoalben **unbedingt sichern und an einen sicheren Ort kopieren**.
+Eine Neuinstallation am selben Ort, an dem schon bislang der AlbumEditor war, überschreibt gnadenlos alle bestehenden Fotoalben. Sie lassen sich nicht wieder herstellen. Aber die Sicherungskopien können nach der Neuinstallation ins Verzeichnin 'Fotoalben' zurück kopiert werden.
+
 Für Linux:
 
-> 2026-09-11_linux-x64.zip 
+> AlbumEditor_2026-10-26_linux-x64.zip 
 
 Für NixOS:
 
@@ -22,7 +27,7 @@ Für NixOS:
 
 für Windows:
 
-> 2026-09-10_win-x64.zip
+> AlbumEditor_2026-10-26_win-x64.zip
 
 herunterladen und entpacken.
 
@@ -36,7 +41,7 @@ herunterladen und ausführen. Installiert und startet automatisch den AlbumEdito
 Für die zip-Dateien gilt:
 
 ### …linux-x64.zip
-Für Linux. Das Programm muss irgendwo im Benutzerverzeichnis gespeichert sein. Darüber hinaus braucht es keine Installation. Das Programm erwartet die Bilder für die Alben im Bilderverzeichnis. Gestartet wird das Programm mit der Datei 'Album' ganz unten im Verzeichnis 'bin'. Anklicken genügt.
+Für Linux. Das Verzeichnis 'Album' muss irgendwo im Benutzerverzeichnis gespeichert sein. Darüber hinaus braucht es keine Installation. Das Programm erwartet die Bilder für die Alben im Verzeichnis 'Pictures'. Gestartet wird das Programm mit der Datei 'Album'.
 
 ### …nixOS.zip
 Die Version für NixOS. Das Programm irgendwo im Benutzerverzeichnis entpacken. Das Programm erwartet die Bilder für die Fotoalben im Verzeichnis 'Pictures'. Ins Verzeichnis Album wechseln. Beim ersten Start lautet der Befehl:
